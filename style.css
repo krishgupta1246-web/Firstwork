@@ -1,0 +1,196 @@
+body{
+    background-image: url(backgroundimage.jpeg);
+    background-size: cover;
+}
+.instruction{
+    display: inline-block;
+    border-style: solid;
+    border-color: rgb(7, 56, 20);
+    margin-left: 433px;
+    font-family: sports;
+    padding: 22px;    
+    text-shadow: 5px 5px 10px;
+    box-shadow: 5px -1px 12px;
+    text-align: center;
+}
+
+.signup{
+    display: inline-block;
+    border-style:outset;
+    border-color: rgb(26, 77, 40);
+    background: linear-gradient(green , black);
+    padding: 10px;
+
+}
+
+@font-face {
+    font-family: mario font;
+    src: url(SuperMario256.ttf);
+}
+@font-face {
+        font-family: sports;
+    src: url(PressStart2P.ttf);
+} 
+
+h1{
+    display: inline-block;
+    border: solid;
+    transform: scale(1);
+    color: green;
+    font-family: sports;
+  position: relative;
+  animation: LtoR 5s linear infinite;
+}
+
+@keyframes LtoR {
+  from {
+    left: 0%;
+  }
+  to {
+    left: 100%;
+  }
+}
+   h2{
+    color: green;
+    font-family: consolas;
+    text-align: center;
+   }
+
+p{
+    color: green;
+    font-family: mario font;
+}
+input{
+    background-color: lightgreen;
+}
+
+label{
+    color:  green;
+}
+::placeholder{
+    color: #556B2F;
+
+}
+h3{
+    background-color: black;
+    color: green;
+}
+
+h4{
+    background-color: rgb(75, 144, 77);
+}
+label{
+    padding: 5px;
+}
+label{
+    margin-right: 10px;
+}
+body{
+    margin: 50px;
+}
+.Emaill{
+    margin-left: 24px;
+}
+.fname{
+    margin-left: -15px;
+}
+.lname{
+    margin-left: -15px;
+}
+hr{
+    border: 1px solid rgb(43, 97, 43)
+}
+.settings{
+   margin-left: 1305px;
+   margin-top: 5px;
+   position: fixed;
+   background-color:rgb(74, 165, 4) ;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+.settinglabel{
+    margin-left: 1300px;
+    margin-top: -44px;
+    position: fixed;
+}
+.Go{
+    background-color: green;
+    margin-left: 560px;
+    padding: 10px;
+    font-family: sports;
+    cursor: pointer;
+}
+
+.Go:hover{
+    background-color: rgb(80, 169, 33);
+}
+
+.feel{
+    margin-top:2%;
+    margin-left: 375px;
+}
+
+
+#wholelottapara{
+   color: #35a12b;
+}
+
+#rsetlog:hover{
+    background-color: green;
+    cursor: pointer;
+}
+#sublog:hover{
+    background-color: green;
+    cursor: pointer;
+}
+#rsetsignup:hover{
+    background-color: green;
+    cursor: pointer;
+}
+#STARTbutt:hover{
+    background-color: rgb(33, 188, 33);
+}
+.Startbutt{
+    background-color: green;
+    width: 50%;
+    height: 350px;
+    font-size: 75px;
+    margin-left: 24%;
+    margin-top: 8%;
+    font-family: mario font;
+}
+#line1{
+    background-color: rgb(27, 59, 5);
+}
+
+#line9{
+    font-family: mario font;
+    color: rgb(0, 0, 0);
+    background-color: green;
+    margin-left: 21%;
+    margin-top: 5%;
+    font-size: 42px;
+    border: 1px solid black;
+    display: inline-block;
+}
+.games {
+    display: inline-block;
+    position: relative;
+    height: 400px;
+    width: 390px;
+    margin: 20px;
+    margin-top: 3%;
+}
+.games img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    transition: 0.5s ease;
+}
+.afhov{
+    opacity: 0;
+}
+.afhov:hover{
+    opacity: 1;
+}
