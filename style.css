@@ -195,3 +195,13 @@ hr{
 .afhov:hover{
     opacity: 1;
 }
+#infoforplay{
+    border: 1px solid rgb(0, 0, 0);
+    margin-left: 464px;
+    margin-top: 120px;
+    background: linear-gradient(rgba(0, 0, 0, 0.908) , rgb(6, 43, 6));
+    padding: 10px 25px;
+    font-size: larger;
+    padding: 15px 35px;
+    display: inline-block;
+}
