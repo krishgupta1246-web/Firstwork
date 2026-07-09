@@ -140,10 +140,12 @@ hr{
     background-color: green;
     cursor: pointer;
 }
+
 #sublog:hover{
     background-color: green;
     cursor: pointer;
 }
+
 #rsetsignup:hover{
     background-color: green;
     cursor: pointer;
@@ -187,7 +189,7 @@ hr{
     position: absolute;
     height: 100%;
     width: 100%;
-    transition: 0.5s ease;
+    transition: 0.5s ease-in-out;
 }
 .afhov{
     opacity: 0;
@@ -195,13 +197,15 @@ hr{
 .afhov:hover{
     opacity: 1;
 }
+
 #infoforplay{
     border: 1px solid rgb(0, 0, 0);
-    margin-left: 464px;
+    margin-left: 375px;
     margin-top: 120px;
     background: linear-gradient(rgba(0, 0, 0, 0.908) , rgb(6, 43, 6));
     padding: 10px 25px;
     font-size: larger;
     padding: 15px 35px;
     display: inline-block;
+    font-family: sports;
 }
